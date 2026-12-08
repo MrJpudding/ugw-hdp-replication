@@ -1,0 +1,2 @@
+# Preserve exact byte-level line endings across Windows/Linux/macOS for SHA-256 freeze verification
+* -text
