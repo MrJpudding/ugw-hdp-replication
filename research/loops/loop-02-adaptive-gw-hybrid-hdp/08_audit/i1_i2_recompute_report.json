@@ -1,0 +1,25 @@
+{
+  "freeze_sha256_pass": "8/8",
+  "locked_csv_sha256_pass": "28/28",
+  "dev_vs_locked_overlap": [],
+  "dev_vs_locked_short_overlap": [],
+  "src_vs_locked_overlap": [],
+  "src_vs_locked_short_overlap": [],
+  "ugw_monotonicity_max_inc": {
+    "eps_0.05": 2.220446049250313e-16,
+    "eps_0.12": 0.0
+  },
+  "degenerate_single_class_units": [
+    "ApacheJIT/hadoop"
+  ],
+  "evaluable_locked_units": 27,
+  "manual_down_spline_lrt_sigpos": 0.0,
+  "manual_up_spline_lrt_sigpos": 0.0,
+  "max_abs_diff_ext9": 9.8879238130678e-17,
+  "max_abs_diff_ext11": 9.8879238130678e-17,
+  "max_abs_diff_ablations": 1.1102230246251565e-16,
+  "max_abs_diff_eb05": 9.8879238130678e-17,
+  "max_abs_diff_static21_m11": 9.8879238130678e-17,
+  "max_abs_diff_n_ge_100": 9.540979117872439e-17,
+  "overall_i1_i2_pass": true
+}

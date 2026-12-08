@@ -1,0 +1,278 @@
+{
+  "created_at": "2026-12-07T22:35:55+08:00",
+  "loop_id": "loop-02-adaptive-gw-hybrid-hdp",
+  "policy": "100% fresh never-touched held-out split; zero overlap with Loop 01; zero label inspection prior to G2 approval",
+  "counts": {
+    "defectors_py_locked": 12,
+    "github15_locked": 9,
+    "apachejit_locked": 7,
+    "total_locked": 28
+  },
+  "defectors_py": [
+    {
+      "unit_id": "DefectorsPy/yolov5",
+      "repo": "yolov5",
+      "n_valid": 40,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 102.5,
+      "sha256": "6fcc45ffd2d0d1a1fa5883abc3b36c95b09993cb550606aca28f55f0396bbcf9"
+    },
+    {
+      "unit_id": "DefectorsPy/black",
+      "repo": "black",
+      "n_valid": 49,
+      "n_features": 30,
+      "effort_min": 24.0,
+      "effort_median": 171.0,
+      "sha256": "93c72f38c095a586f039c8e50b87b5334f22dcbf2f320c6bca0cfd2f1bbed259"
+    },
+    {
+      "unit_id": "DefectorsPy/redash",
+      "repo": "redash",
+      "n_valid": 196,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 55.5,
+      "sha256": "82302352c38d0dca8c4155f51372e962a9a029eaedf735ba111ba79f6ec1defe"
+    },
+    {
+      "unit_id": "DefectorsPy/localstack",
+      "repo": "localstack",
+      "n_valid": 141,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 76.0,
+      "sha256": "8833b26bf5dac71a71d0d6b55fb785121af2ddae89d3813f352c8fd675ab3c1b"
+    },
+    {
+      "unit_id": "DefectorsPy/numpy",
+      "repo": "numpy",
+      "n_valid": 316,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 126.0,
+      "sha256": "1dcc3ff17daa4583da33e21fa2397b6bfba5a79be52429fb94db3a3a1f03c21d"
+    },
+    {
+      "unit_id": "DefectorsPy/poetry",
+      "repo": "poetry",
+      "n_valid": 346,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 5.0,
+      "sha256": "183f6f75fdf4a3c272f7837147a673c645f0dcfdc48ff058e734d37a6402a635"
+    },
+    {
+      "unit_id": "DefectorsPy/pandas",
+      "repo": "pandas",
+      "n_valid": 618,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 101.0,
+      "sha256": "52a2efdf6ce6c2ee4078f144987a229b96b4acbda914ee53a1b61d95cc3cbace"
+    },
+    {
+      "unit_id": "DefectorsPy/scikit-learn",
+      "repo": "scikit-learn",
+      "n_valid": 945,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 96.0,
+      "sha256": "549463b298b6d453e1d944ead528fd1c2bd1494375026d5113b5e632d44b3903"
+    },
+    {
+      "unit_id": "DefectorsPy/lightning",
+      "repo": "lightning",
+      "n_valid": 601,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 52.0,
+      "sha256": "b25c533dd72915f011e48218ea3c8c1166e0d83fef20952381b54d513a4b2795"
+    },
+    {
+      "unit_id": "DefectorsPy/airflow",
+      "repo": "airflow",
+      "n_valid": 1681,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 68.0,
+      "sha256": "dfea99123aef703548dbc2326229b0d3ed933010c592f6477a7518c1795bde45"
+    },
+    {
+      "unit_id": "DefectorsPy/sentry",
+      "repo": "sentry",
+      "n_valid": 3768,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 35.0,
+      "sha256": "4957be386bc3000c4eebe90279c7fd782f4b4fcb462c582465d8df1552bb6e52"
+    },
+    {
+      "unit_id": "DefectorsPy/ansible",
+      "repo": "ansible",
+      "n_valid": 7347,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 113.0,
+      "sha256": "c6487a279a543a146ab9cbf8bfd9255606142d659e0f86df984c85d0a9cb86e5"
+    }
+  ],
+  "github15": [
+    {
+      "unit_id": "GitHub15/android-uil",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/Android-Universal-Image-Loader-1.7.0-Unified.csv",
+      "n_raw": 84,
+      "n_valid": 84,
+      "n_features": 60,
+      "effort_min": 3.0,
+      "effort_median": 33.5,
+      "sha256": "a9f940706f54550f289de75c7da795e06468d358dfa7b1e6082bda38e8cb3241"
+    },
+    {
+      "unit_id": "GitHub15/mapdb",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/mapdb-mapdb-0.9.6-Unified.csv",
+      "n_raw": 348,
+      "n_valid": 348,
+      "n_features": 60,
+      "effort_min": 2.0,
+      "effort_median": 32.5,
+      "sha256": "ca195470cce7ba364c9b3ebce4f9fa3dbab29fa200cf3744ad7775e348ed3806"
+    },
+    {
+      "unit_id": "GitHub15/oryx",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/oryx-Unified.csv",
+      "n_raw": 562,
+      "n_valid": 562,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 35.0,
+      "sha256": "0e2f935c3c064937b603c31e07da4fa2e66db4b64cfeab94da30ce07500350d6"
+    },
+    {
+      "unit_id": "GitHub15/junit",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/JUnit-Unified.csv",
+      "n_raw": 770,
+      "n_valid": 770,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 10.0,
+      "sha256": "b718e41e21c4d7817d40520a3d3b89d7131afdb8684cee23dddf00a01d184760"
+    },
+    {
+      "unit_id": "GitHub15/ceylon-ide",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/ceylon-ide-eclipse-1.1.0-Unified.csv",
+      "n_raw": 1651,
+      "n_valid": 1651,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 24.0,
+      "sha256": "4d1809954d397801338983d50f4f638e8d2ad91304692a3fe2fbaa0271e3255f"
+    },
+    {
+      "unit_id": "GitHub15/titan",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/titan-0.5.1-Unified.csv",
+      "n_raw": 1770,
+      "n_valid": 1770,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 23.0,
+      "sha256": "0d8ac62cd92b4581fdbd76499cc0baf05bca539b00df6f7b0c078fd8f174ccd4"
+    },
+    {
+      "unit_id": "GitHub15/broadleaf",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/BroadleafCommerce-broadleaf-3.0.10-GA-Unified.csv",
+      "n_raw": 2094,
+      "n_valid": 2094,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 34.0,
+      "sha256": "a9f196726b9c40f222710c2d1007e12658fa87ca8769bc57c07f47731b58fed5"
+    },
+    {
+      "unit_id": "GitHub15/orientdb",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/orientdb-1.6.2-Unified.csv",
+      "n_raw": 2098,
+      "n_valid": 2098,
+      "n_features": 60,
+      "effort_min": 2.0,
+      "effort_median": 36.5,
+      "sha256": "101f7ba65aa6d078cdc25a8bda84c67d9749685f59512ce3b3dd44447020e60f"
+    },
+    {
+      "unit_id": "GitHub15/elasticsearch",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/Elasticsearch-0.90.11-Unified.csv",
+      "n_raw": 6480,
+      "n_valid": 6480,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 27.0,
+      "sha256": "35cb9b31fa0c7ceefa8e57e14cd91766d94572f39d45eb47ec7b3c718e4a0c6a"
+    }
+  ],
+  "apachejit": [
+    {
+      "unit_id": "ApacheJIT/cassandra",
+      "project": "apache/cassandra",
+      "n_rows": 8159,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 32.0,
+      "sha256": "928961825b4a2b316750bae6f005c92ffd08cd7de864659e7c4e3fb37eca7073"
+    },
+    {
+      "unit_id": "ApacheJIT/flink",
+      "project": "apache/flink",
+      "n_rows": 11691,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 104.0,
+      "sha256": "19fd85d628b75103c43a8edb2d458ecf597e6e9ba437e0afc79ae11d3a500992"
+    },
+    {
+      "unit_id": "ApacheJIT/hadoop",
+      "project": "apache/hadoop",
+      "n_rows": 11964,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 70.0,
+      "sha256": "75e461e5686ded322be82d43906579dc6a4234405fef837f5ebe2155e1d791e8"
+    },
+    {
+      "unit_id": "ApacheJIT/ignite",
+      "project": "apache/ignite",
+      "n_rows": 12036,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 40.0,
+      "sha256": "eba4af2250429d83b349e0325f83e2c2e76416b310e714ba7e7e8bb1ea5aca8e"
+    },
+    {
+      "unit_id": "ApacheJIT/kafka",
+      "project": "apache/kafka",
+      "n_rows": 2384,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 93.0,
+      "sha256": "22cd88c46c4bb13bedf0dc874cc6a769822407b1da3a4c1c3064370f3473f152"
+    },
+    {
+      "unit_id": "ApacheJIT/spark",
+      "project": "apache/spark",
+      "n_rows": 1465,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 156.0,
+      "sha256": "afed4ff6255898897e5f9104fc526014d12664187dc497786c17b67bd111a68e"
+    },
+    {
+      "unit_id": "ApacheJIT/zookeeper",
+      "project": "apache/zookeeper",
+      "n_rows": 839,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 88.0,
+      "sha256": "3999647f27937aa1e93df0de7d784955ceada8d035bca0f5fa70a7952832ad71"
+    }
+  ]
+}

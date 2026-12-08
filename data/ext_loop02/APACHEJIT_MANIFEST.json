@@ -1,0 +1,133 @@
+{
+  "dev": [
+    {
+      "unit_id": "ApacheJIT/activemq",
+      "project": "apache/activemq",
+      "n_rows": 6126,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 33.0,
+      "sha256": "a9969201d7bf847445de5df1c0d70ceb5bad398a0c1bcbfe346595c794aff075",
+      "pos_rate": 0.2292
+    },
+    {
+      "unit_id": "ApacheJIT/camel",
+      "project": "apache/camel",
+      "n_rows": 22700,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 51.0,
+      "sha256": "740847842013c2463dad5b990ef34b161adcabbfc73eea65bced101fdbd6beaa",
+      "pos_rate": 0.1356
+    },
+    {
+      "unit_id": "ApacheJIT/groovy",
+      "project": "apache/groovy",
+      "n_rows": 8059,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 37.0,
+      "sha256": "fdebeb6aefbe7cee18f88b740012cb18896d58f4a53fd9078fdaefc4b57f0241",
+      "pos_rate": 0.2003
+    },
+    {
+      "unit_id": "ApacheJIT/hbase",
+      "project": "apache/hbase",
+      "n_rows": 8730,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 64.0,
+      "sha256": "27f134e8c52ebf31245af1cba7fbd1340dd71df29814f959fa66c078176efbd6",
+      "pos_rate": 0.4332
+    },
+    {
+      "unit_id": "ApacheJIT/hive",
+      "project": "apache/hive",
+      "n_rows": 6842,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 125.5,
+      "sha256": "fd7f2e72edbfb4ec08388cf4e9dcecd88f51d586d85f4424a9cf8413c41070fd",
+      "pos_rate": 0.6172
+    },
+    {
+      "unit_id": "ApacheJIT/zeppelin",
+      "project": "apache/zeppelin",
+      "n_rows": 1451,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 65.0,
+      "sha256": "519e4b55851931e136dc6cb2767ee99467c69b4da8f314e755e8c060afc736f2",
+      "pos_rate": 0.4287
+    }
+  ],
+  "locked_heldout": [
+    {
+      "unit_id": "ApacheJIT/cassandra",
+      "project": "apache/cassandra",
+      "n_rows": 8159,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 32.0,
+      "sha256": "928961825b4a2b316750bae6f005c92ffd08cd7de864659e7c4e3fb37eca7073"
+    },
+    {
+      "unit_id": "ApacheJIT/flink",
+      "project": "apache/flink",
+      "n_rows": 11691,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 104.0,
+      "sha256": "19fd85d628b75103c43a8edb2d458ecf597e6e9ba437e0afc79ae11d3a500992"
+    },
+    {
+      "unit_id": "ApacheJIT/hadoop",
+      "project": "apache/hadoop",
+      "n_rows": 11964,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 70.0,
+      "sha256": "75e461e5686ded322be82d43906579dc6a4234405fef837f5ebe2155e1d791e8"
+    },
+    {
+      "unit_id": "ApacheJIT/ignite",
+      "project": "apache/ignite",
+      "n_rows": 12036,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 40.0,
+      "sha256": "eba4af2250429d83b349e0325f83e2c2e76416b310e714ba7e7e8bb1ea5aca8e"
+    },
+    {
+      "unit_id": "ApacheJIT/kafka",
+      "project": "apache/kafka",
+      "n_rows": 2384,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 93.0,
+      "sha256": "22cd88c46c4bb13bedf0dc874cc6a769822407b1da3a4c1c3064370f3473f152"
+    },
+    {
+      "unit_id": "ApacheJIT/spark",
+      "project": "apache/spark",
+      "n_rows": 1465,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 156.0,
+      "sha256": "afed4ff6255898897e5f9104fc526014d12664187dc497786c17b67bd111a68e"
+    },
+    {
+      "unit_id": "ApacheJIT/zookeeper",
+      "project": "apache/zookeeper",
+      "n_rows": 839,
+      "n_features": 13,
+      "effort_min": 1.0,
+      "effort_median": 88.0,
+      "sha256": "3999647f27937aa1e93df0de7d784955ceada8d035bca0f5fa70a7952832ad71"
+    }
+  ],
+  "excluded_same_family": [
+    "apache/hadoop-hdfs",
+    "apache/hadoop-mapreduce"
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "dev": [
+    {
+      "unit_id": "GitHub15/mcMMO",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/mcMMO-1.4.06-Unified.csv",
+      "n_raw": 329,
+      "n_valid": 329,
+      "n_features": 60,
+      "effort_min": 3.0,
+      "effort_median": 42.0,
+      "sha256": "ea0c6ea878de644b471b507cba18643854a64a8c374695cf4dfa6bb69f0daab2",
+      "pos_rate": 0.1733
+    },
+    {
+      "unit_id": "GitHub15/antlr4",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/antlr4-4.2-Unified.csv",
+      "n_raw": 525,
+      "n_valid": 525,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 27.0,
+      "sha256": "7fc245028a9bd984573a0b4c86017765a1c3ba32f45999367475d6ebc4d8fafc",
+      "pos_rate": 0.04
+    },
+    {
+      "unit_id": "GitHub15/netty",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/Netty-Unified.csv",
+      "n_raw": 1300,
+      "n_valid": 1300,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 30.0,
+      "sha256": "c59d4946338e4793acca7e321e931ad69c642530e9fb5b1d144a8feefe54d4ac",
+      "pos_rate": 0.2085
+    },
+    {
+      "unit_id": "GitHub15/mct",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/mct-1.7b1-Unified.csv",
+      "n_raw": 2050,
+      "n_valid": 2050,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 23.0,
+      "sha256": "f2342ddab617fdfa9a708188c8d52f0e41517a1bad6bcd66304ce4ce201773a0",
+      "pos_rate": 0.0044
+    },
+    {
+      "unit_id": "GitHub15/hazelcast",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/hazelcast-3.3-EA-Unified.csv",
+      "n_raw": 3765,
+      "n_valid": 3765,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 25.0,
+      "sha256": "bca2d59d20b29a123acf7915e36adda45a2569c2697e76a51ec094ece17a86bd",
+      "pos_rate": 0.1009
+    },
+    {
+      "unit_id": "GitHub15/neo4j",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/Neo4j-Unified.csv",
+      "n_raw": 6705,
+      "n_valid": 6705,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 21.0,
+      "sha256": "4021424a3c78792e83ef004f53ed869d8eb198c077b56f6cd50364eff097ecad",
+      "pos_rate": 0.0087
+    }
+  ],
+  "locked_heldout": [
+    {
+      "unit_id": "GitHub15/android-uil",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/Android-Universal-Image-Loader-1.7.0-Unified.csv",
+      "n_raw": 84,
+      "n_valid": 84,
+      "n_features": 60,
+      "effort_min": 3.0,
+      "effort_median": 33.5,
+      "sha256": "a9f940706f54550f289de75c7da795e06468d358dfa7b1e6082bda38e8cb3241"
+    },
+    {
+      "unit_id": "GitHub15/mapdb",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/mapdb-mapdb-0.9.6-Unified.csv",
+      "n_raw": 348,
+      "n_valid": 348,
+      "n_features": 60,
+      "effort_min": 2.0,
+      "effort_median": 32.5,
+      "sha256": "ca195470cce7ba364c9b3ebce4f9fa3dbab29fa200cf3744ad7775e348ed3806"
+    },
+    {
+      "unit_id": "GitHub15/oryx",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/oryx-Unified.csv",
+      "n_raw": 562,
+      "n_valid": 562,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 35.0,
+      "sha256": "0e2f935c3c064937b603c31e07da4fa2e66db4b64cfeab94da30ce07500350d6"
+    },
+    {
+      "unit_id": "GitHub15/junit",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/JUnit-Unified.csv",
+      "n_raw": 770,
+      "n_valid": 770,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 10.0,
+      "sha256": "b718e41e21c4d7817d40520a3d3b89d7131afdb8684cee23dddf00a01d184760"
+    },
+    {
+      "unit_id": "GitHub15/ceylon-ide",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/ceylon-ide-eclipse-1.1.0-Unified.csv",
+      "n_raw": 1651,
+      "n_valid": 1651,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 24.0,
+      "sha256": "4d1809954d397801338983d50f4f638e8d2ad91304692a3fe2fbaa0271e3255f"
+    },
+    {
+      "unit_id": "GitHub15/titan",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/titan-0.5.1-Unified.csv",
+      "n_raw": 1770,
+      "n_valid": 1770,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 23.0,
+      "sha256": "0d8ac62cd92b4581fdbd76499cc0baf05bca539b00df6f7b0c078fd8f174ccd4"
+    },
+    {
+      "unit_id": "GitHub15/broadleaf",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/BroadleafCommerce-broadleaf-3.0.10-GA-Unified.csv",
+      "n_raw": 2094,
+      "n_valid": 2094,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 34.0,
+      "sha256": "a9f196726b9c40f222710c2d1007e12658fa87ca8769bc57c07f47731b58fed5"
+    },
+    {
+      "unit_id": "GitHub15/orientdb",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/orientdb-1.6.2-Unified.csv",
+      "n_raw": 2098,
+      "n_valid": 2098,
+      "n_features": 60,
+      "effort_min": 2.0,
+      "effort_median": 36.5,
+      "sha256": "101f7ba65aa6d078cdc25a8bda84c67d9749685f59512ce3b3dd44447020e60f"
+    },
+    {
+      "unit_id": "GitHub15/elasticsearch",
+      "source_member": "UnifiedBugDataset-1.2/GitHub/csv-class/Elasticsearch-0.90.11-Unified.csv",
+      "n_raw": 6480,
+      "n_valid": 6480,
+      "n_features": 60,
+      "effort_min": 1.0,
+      "effort_median": 27.0,
+      "sha256": "35cb9b31fa0c7ceefa8e57e14cd91766d94572f39d45eb47ec7b3c718e4a0c6a"
+    }
+  ]
+}

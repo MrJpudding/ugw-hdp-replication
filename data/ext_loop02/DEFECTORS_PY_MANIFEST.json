@@ -1,0 +1,237 @@
+{
+  "dev": [
+    {
+      "unit_id": "DefectorsPy/pipenv",
+      "repo": "pipenv",
+      "n_valid": 47,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 207.0,
+      "sha256": "b7838c80c9bf1f8f4055856ebec796e8a0d11f33bd90a5dfbcc89185bee23578",
+      "pos_rate": 0.6383
+    },
+    {
+      "unit_id": "DefectorsPy/django-rest-framework",
+      "repo": "django-rest-framework",
+      "n_valid": 58,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 71.5,
+      "sha256": "062e560ad83d6e6e6a5da4b769db5efe194b0dab76f2fcfb4a273b36afebc476",
+      "pos_rate": 0.8276
+    },
+    {
+      "unit_id": "DefectorsPy/jax",
+      "repo": "jax",
+      "n_valid": 117,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 183.0,
+      "sha256": "927d27f27481b4ef42b93757f44b38098ffdcbc2e5f13959b7a0b63a81109081",
+      "pos_rate": 0.6496
+    },
+    {
+      "unit_id": "DefectorsPy/scrapy",
+      "repo": "scrapy",
+      "n_valid": 207,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 63.0,
+      "sha256": "8df62c6812df29f60f8e33c41dfc00ca5c7c0c45f9711239c1b4f268070f2482",
+      "pos_rate": 0.5604
+    },
+    {
+      "unit_id": "DefectorsPy/openpilot",
+      "repo": "openpilot",
+      "n_valid": 229,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 70.0,
+      "sha256": "1cbc9389ecee4f6bad14820430e0a3473367111f95259a084843d087591e473c",
+      "pos_rate": 0.6769
+    },
+    {
+      "unit_id": "DefectorsPy/celery",
+      "repo": "celery",
+      "n_valid": 326,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 58.0,
+      "sha256": "13d6eccf7aa443a7d73537be25f50b6504d28738fdb298500bf3aafbc156f7bd",
+      "pos_rate": 0.6196
+    },
+    {
+      "unit_id": "DefectorsPy/spaCy",
+      "repo": "spaCy",
+      "n_valid": 536,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 54.0,
+      "sha256": "53a0be9110715622ff024b13bdf7e4ad122ac1626212965a5786599c0988aef6",
+      "pos_rate": 0.6213
+    },
+    {
+      "unit_id": "DefectorsPy/transformers",
+      "repo": "transformers",
+      "n_valid": 532,
+      "n_features": 30,
+      "effort_min": 4.0,
+      "effort_median": 290.0,
+      "sha256": "f9a97dc077130e551bec165cee87a0fa91b4ce99fa2b5c7813a2b47e3e9b391e",
+      "pos_rate": 0.3609
+    },
+    {
+      "unit_id": "DefectorsPy/django",
+      "repo": "django",
+      "n_valid": 1018,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 45.0,
+      "sha256": "4e1612c5fc54aff4623f55e15973bda11315bd44ac231aa3e9b8888444dad711",
+      "pos_rate": 0.7122
+    },
+    {
+      "unit_id": "DefectorsPy/cpython",
+      "repo": "cpython",
+      "n_valid": 1712,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 118.0,
+      "sha256": "4a264c182dcd58e869a5466dfa71cc4cea13b8946e7a6bc16eea658b2b97a371",
+      "pos_rate": 0.3002
+    },
+    {
+      "unit_id": "DefectorsPy/ray",
+      "repo": "ray",
+      "n_valid": 1949,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 69.0,
+      "sha256": "2bf51a4e7f2dc8ee1b772181d16cbdc9b3eb9c3887c6056fa350c671b31dd6ae",
+      "pos_rate": 0.685
+    },
+    {
+      "unit_id": "DefectorsPy/core",
+      "repo": "core",
+      "n_valid": 5100,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 83.0,
+      "sha256": "cd69a24e1442a348bca5074d1f93cfdb8b5128e52d00c50fe87804c9082da461",
+      "pos_rate": 0.8627
+    }
+  ],
+  "locked_heldout": [
+    {
+      "unit_id": "DefectorsPy/yolov5",
+      "repo": "yolov5",
+      "n_valid": 40,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 102.5,
+      "sha256": "6fcc45ffd2d0d1a1fa5883abc3b36c95b09993cb550606aca28f55f0396bbcf9"
+    },
+    {
+      "unit_id": "DefectorsPy/black",
+      "repo": "black",
+      "n_valid": 49,
+      "n_features": 30,
+      "effort_min": 24.0,
+      "effort_median": 171.0,
+      "sha256": "93c72f38c095a586f039c8e50b87b5334f22dcbf2f320c6bca0cfd2f1bbed259"
+    },
+    {
+      "unit_id": "DefectorsPy/redash",
+      "repo": "redash",
+      "n_valid": 196,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 55.5,
+      "sha256": "82302352c38d0dca8c4155f51372e962a9a029eaedf735ba111ba79f6ec1defe"
+    },
+    {
+      "unit_id": "DefectorsPy/localstack",
+      "repo": "localstack",
+      "n_valid": 141,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 76.0,
+      "sha256": "8833b26bf5dac71a71d0d6b55fb785121af2ddae89d3813f352c8fd675ab3c1b"
+    },
+    {
+      "unit_id": "DefectorsPy/numpy",
+      "repo": "numpy",
+      "n_valid": 316,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 126.0,
+      "sha256": "1dcc3ff17daa4583da33e21fa2397b6bfba5a79be52429fb94db3a3a1f03c21d"
+    },
+    {
+      "unit_id": "DefectorsPy/poetry",
+      "repo": "poetry",
+      "n_valid": 346,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 5.0,
+      "sha256": "183f6f75fdf4a3c272f7837147a673c645f0dcfdc48ff058e734d37a6402a635"
+    },
+    {
+      "unit_id": "DefectorsPy/pandas",
+      "repo": "pandas",
+      "n_valid": 618,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 101.0,
+      "sha256": "52a2efdf6ce6c2ee4078f144987a229b96b4acbda914ee53a1b61d95cc3cbace"
+    },
+    {
+      "unit_id": "DefectorsPy/scikit-learn",
+      "repo": "scikit-learn",
+      "n_valid": 945,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 96.0,
+      "sha256": "549463b298b6d453e1d944ead528fd1c2bd1494375026d5113b5e632d44b3903"
+    },
+    {
+      "unit_id": "DefectorsPy/lightning",
+      "repo": "lightning",
+      "n_valid": 601,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 52.0,
+      "sha256": "b25c533dd72915f011e48218ea3c8c1166e0d83fef20952381b54d513a4b2795"
+    },
+    {
+      "unit_id": "DefectorsPy/airflow",
+      "repo": "airflow",
+      "n_valid": 1681,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 68.0,
+      "sha256": "dfea99123aef703548dbc2326229b0d3ed933010c592f6477a7518c1795bde45"
+    },
+    {
+      "unit_id": "DefectorsPy/sentry",
+      "repo": "sentry",
+      "n_valid": 3768,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 35.0,
+      "sha256": "4957be386bc3000c4eebe90279c7fd782f4b4fcb462c582465d8df1552bb6e52"
+    },
+    {
+      "unit_id": "DefectorsPy/ansible",
+      "repo": "ansible",
+      "n_valid": 7347,
+      "n_features": 30,
+      "effort_min": 1.0,
+      "effort_median": 113.0,
+      "sha256": "c6487a279a543a146ab9cbf8bfd9255606142d659e0f86df984c85d0a9cb86e5"
+    }
+  ],
+  "excluded_n1": [
+    "freqtrade"
+  ]
+}

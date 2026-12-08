@@ -1,0 +1,13 @@
+{
+  "frozen_model": "S5_Refined_SafeGate-FUGW (+ decoupled Pareto-EA head)",
+  "g2_approved_by": "User",
+  "timestamp_utc": "2026-12-07T11:57:16Z",
+  "files_sha256": {
+    "data_loader.py": "4964a8d58618ad635c100fd0c18e6ad7519289df6637736c08f3d6dd401f43be",
+    "metrics.py": "1c789b5c93bb66f607686e9e104118d3f0d8cd1e9c1c80874ca5ca73445581de",
+    "baselines.py": "c8ac36d9d4ca25f82a39bb85cc0f46098ad81c421536f6203f91fb3a9f231ccf",
+    "candidates.py": "0e6c7cce8c9405a272a31cdcf16c393ed22a4147b676b85ce88070013771173c",
+    "run_s5_refined_audit.py": "0464e827d9f62dd8b4a4d7c3d3a63df74737c0b9fe6333c58bc82bb44f636dac",
+    "run_g2_heldout_confirmatory.py": "c151b847bf97f1d1f927344836de929c4d135a9872adcc2aa2833dc00bda66cd"
+  }
+}

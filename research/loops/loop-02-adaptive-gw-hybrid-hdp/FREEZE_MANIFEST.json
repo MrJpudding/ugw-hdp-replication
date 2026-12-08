@@ -1,0 +1,84 @@
+{
+  "loop_id": "loop-02-adaptive-gw-hybrid-hdp",
+  "frozen_at": "2026-12-07T23:23:06+08:00",
+  "frozen_primary_method": "CA-UGW-MPoE(Full)",
+  "frozen_ea_head": "EA_EBDensity(q05)_Full (with q10 reported alongside)",
+  "pre_registered_ablations": [
+    "Ab1_PureGW-Exact(a=1.0)",
+    "Ab2_FixedAnchor(a=0.45)",
+    "Ab3_NoPoE(WeightedLin)",
+    "Ab3b_NoPoE(UnifLin)",
+    "Ab4_NoGWPrec(UnifPoE)",
+    "Ab4b_GWOnly(NoSqrtN)",
+    "Ab5_NoJointLOC",
+    "Ab6_DualSpace-MPoE"
+  ],
+  "hyperparameters_frozen": {
+    "eps": 0.12,
+    "rho_kl": 0.5,
+    "c_T_low_puregw": 0.11,
+    "c_T_high_anchor": 0.35,
+    "alpha_range": [
+      0.45,
+      0.85,
+      1.0
+    ],
+    "top_k_frac": 0.35,
+    "conf_thresh": 0.15,
+    "l2_C": 0.2,
+    "prec_cap_n": 1000,
+    "eb_quantile_primary": 0.05,
+    "eb_gamma": 1.0
+  },
+  "locked_heldout_units": 28,
+  "files": [
+    {
+      "file": "ugw_solver.py",
+      "path": "e:\\Antigravity_Project\\PhD_Thesis\\experiments\\hdp_bench_v2\\ugw_solver.py",
+      "sha256": "b0c5bf58c70d62343971265dc729016c9f4737918be855030e6777ee2690bced",
+      "bytes": 6226
+    },
+    {
+      "file": "candidates_v2.py",
+      "path": "e:\\Antigravity_Project\\PhD_Thesis\\experiments\\hdp_bench_v2\\candidates_v2.py",
+      "sha256": "2b24d6c8aaa7f23868be08877d0b3d8fbd2f1886218a84e2f4cdfba4c53f6f4e",
+      "bytes": 13122
+    },
+    {
+      "file": "run_s5_ablations_v2.py",
+      "path": "e:\\Antigravity_Project\\PhD_Thesis\\experiments\\hdp_bench_v2\\run_s5_ablations_v2.py",
+      "sha256": "22c0d773ee338fcf4816c6fda1ca85e6fa0fe4c4457955df4f938f3f6ca8b20c",
+      "bytes": 21493
+    },
+    {
+      "file": "baselines_v2.py",
+      "path": "e:\\Antigravity_Project\\PhD_Thesis\\experiments\\hdp_bench_v2\\baselines_v2.py",
+      "sha256": "c577dedef71e1785c8bea33e6109d68b5acb7e9e1263885f05a206f832a0bfd9",
+      "bytes": 8653
+    },
+    {
+      "file": "metrics_v2.py",
+      "path": "e:\\Antigravity_Project\\PhD_Thesis\\experiments\\hdp_bench_v2\\metrics_v2.py",
+      "sha256": "af4c6b61afb75e817047158a61aa328ec4ac8ae67b70b408c911f34488166c24",
+      "bytes": 10594
+    },
+    {
+      "file": "audit_pairs_v2.py",
+      "path": "e:\\Antigravity_Project\\PhD_Thesis\\experiments\\hdp_bench_v2\\audit_pairs_v2.py",
+      "sha256": "5ef07aebd8e8106972a8aac8299a62a86270c44760d88bd62f1085a63c67e344",
+      "bytes": 4933
+    },
+    {
+      "file": "data_loader_v2.py",
+      "path": "e:\\Antigravity_Project\\PhD_Thesis\\experiments\\hdp_bench_v2\\data_loader_v2.py",
+      "sha256": "6aa1fb3e9b256a66e3fc5afe8c3e813a4eff4042ab02463ffc1a39cdb7089d21",
+      "bytes": 5601
+    },
+    {
+      "file": "LOCKED_MANIFEST.json",
+      "path": "e:\\Antigravity_Project\\PhD_Thesis\\research\\loops\\loop-02-adaptive-gw-hybrid-hdp\\LOCKED_MANIFEST.json",
+      "sha256": "701de5864c66c446fc5857f0a437dc19a64ab7e9a27fba30eaa3932f1a5f013d",
+      "bytes": 8870
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+target,n,d,n_sources,alpha_T,total_s,ms_per_source
+DefectorsPy/core,5100,30,47,0.45,0.444,9.45
+GitHub15/neo4j,6705,60,47,0.8,0.631,13.42
+ApacheJIT/camel,22700,13,46,1.0,1.061,23.07

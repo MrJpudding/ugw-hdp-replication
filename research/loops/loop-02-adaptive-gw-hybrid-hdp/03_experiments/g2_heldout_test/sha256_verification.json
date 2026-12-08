@@ -1,0 +1,255 @@
+{
+  "verified_at": "2026-12-07T23:34:15+08:00",
+  "freeze_files_total": 8,
+  "freeze_files_passed": 8,
+  "locked_csvs_total": 28,
+  "locked_csvs_passed": 28,
+  "freeze_checks": [
+    {
+      "file": "ugw_solver.py",
+      "expected": "b0c5bf58c70d62343971265dc729016c9f4737918be855030e6777ee2690bced",
+      "actual": "b0c5bf58c70d62343971265dc729016c9f4737918be855030e6777ee2690bced",
+      "match": true
+    },
+    {
+      "file": "candidates_v2.py",
+      "expected": "2b24d6c8aaa7f23868be08877d0b3d8fbd2f1886218a84e2f4cdfba4c53f6f4e",
+      "actual": "2b24d6c8aaa7f23868be08877d0b3d8fbd2f1886218a84e2f4cdfba4c53f6f4e",
+      "match": true
+    },
+    {
+      "file": "run_s5_ablations_v2.py",
+      "expected": "22c0d773ee338fcf4816c6fda1ca85e6fa0fe4c4457955df4f938f3f6ca8b20c",
+      "actual": "22c0d773ee338fcf4816c6fda1ca85e6fa0fe4c4457955df4f938f3f6ca8b20c",
+      "match": true
+    },
+    {
+      "file": "baselines_v2.py",
+      "expected": "c577dedef71e1785c8bea33e6109d68b5acb7e9e1263885f05a206f832a0bfd9",
+      "actual": "c577dedef71e1785c8bea33e6109d68b5acb7e9e1263885f05a206f832a0bfd9",
+      "match": true
+    },
+    {
+      "file": "metrics_v2.py",
+      "expected": "af4c6b61afb75e817047158a61aa328ec4ac8ae67b70b408c911f34488166c24",
+      "actual": "af4c6b61afb75e817047158a61aa328ec4ac8ae67b70b408c911f34488166c24",
+      "match": true
+    },
+    {
+      "file": "audit_pairs_v2.py",
+      "expected": "5ef07aebd8e8106972a8aac8299a62a86270c44760d88bd62f1085a63c67e344",
+      "actual": "5ef07aebd8e8106972a8aac8299a62a86270c44760d88bd62f1085a63c67e344",
+      "match": true
+    },
+    {
+      "file": "data_loader_v2.py",
+      "expected": "6aa1fb3e9b256a66e3fc5afe8c3e813a4eff4042ab02463ffc1a39cdb7089d21",
+      "actual": "6aa1fb3e9b256a66e3fc5afe8c3e813a4eff4042ab02463ffc1a39cdb7089d21",
+      "match": true
+    },
+    {
+      "file": "LOCKED_MANIFEST.json",
+      "expected": "701de5864c66c446fc5857f0a437dc19a64ab7e9a27fba30eaa3932f1a5f013d",
+      "actual": "701de5864c66c446fc5857f0a437dc19a64ab7e9a27fba30eaa3932f1a5f013d",
+      "match": true
+    }
+  ],
+  "locked_checks": [
+    {
+      "suite": "defectors_py",
+      "unit_id": "DefectorsPy/yolov5",
+      "expected": "6fcc45ffd2d0d1a1fa5883abc3b36c95b09993cb550606aca28f55f0396bbcf9",
+      "actual": "6fcc45ffd2d0d1a1fa5883abc3b36c95b09993cb550606aca28f55f0396bbcf9",
+      "match": true
+    },
+    {
+      "suite": "defectors_py",
+      "unit_id": "DefectorsPy/black",
+      "expected": "93c72f38c095a586f039c8e50b87b5334f22dcbf2f320c6bca0cfd2f1bbed259",
+      "actual": "93c72f38c095a586f039c8e50b87b5334f22dcbf2f320c6bca0cfd2f1bbed259",
+      "match": true
+    },
+    {
+      "suite": "defectors_py",
+      "unit_id": "DefectorsPy/redash",
+      "expected": "82302352c38d0dca8c4155f51372e962a9a029eaedf735ba111ba79f6ec1defe",
+      "actual": "82302352c38d0dca8c4155f51372e962a9a029eaedf735ba111ba79f6ec1defe",
+      "match": true
+    },
+    {
+      "suite": "defectors_py",
+      "unit_id": "DefectorsPy/localstack",
+      "expected": "8833b26bf5dac71a71d0d6b55fb785121af2ddae89d3813f352c8fd675ab3c1b",
+      "actual": "8833b26bf5dac71a71d0d6b55fb785121af2ddae89d3813f352c8fd675ab3c1b",
+      "match": true
+    },
+    {
+      "suite": "defectors_py",
+      "unit_id": "DefectorsPy/numpy",
+      "expected": "1dcc3ff17daa4583da33e21fa2397b6bfba5a79be52429fb94db3a3a1f03c21d",
+      "actual": "1dcc3ff17daa4583da33e21fa2397b6bfba5a79be52429fb94db3a3a1f03c21d",
+      "match": true
+    },
+    {
+      "suite": "defectors_py",
+      "unit_id": "DefectorsPy/poetry",
+      "expected": "183f6f75fdf4a3c272f7837147a673c645f0dcfdc48ff058e734d37a6402a635",
+      "actual": "183f6f75fdf4a3c272f7837147a673c645f0dcfdc48ff058e734d37a6402a635",
+      "match": true
+    },
+    {
+      "suite": "defectors_py",
+      "unit_id": "DefectorsPy/pandas",
+      "expected": "52a2efdf6ce6c2ee4078f144987a229b96b4acbda914ee53a1b61d95cc3cbace",
+      "actual": "52a2efdf6ce6c2ee4078f144987a229b96b4acbda914ee53a1b61d95cc3cbace",
+      "match": true
+    },
+    {
+      "suite": "defectors_py",
+      "unit_id": "DefectorsPy/scikit-learn",
+      "expected": "549463b298b6d453e1d944ead528fd1c2bd1494375026d5113b5e632d44b3903",
+      "actual": "549463b298b6d453e1d944ead528fd1c2bd1494375026d5113b5e632d44b3903",
+      "match": true
+    },
+    {
+      "suite": "defectors_py",
+      "unit_id": "DefectorsPy/lightning",
+      "expected": "b25c533dd72915f011e48218ea3c8c1166e0d83fef20952381b54d513a4b2795",
+      "actual": "b25c533dd72915f011e48218ea3c8c1166e0d83fef20952381b54d513a4b2795",
+      "match": true
+    },
+    {
+      "suite": "defectors_py",
+      "unit_id": "DefectorsPy/airflow",
+      "expected": "dfea99123aef703548dbc2326229b0d3ed933010c592f6477a7518c1795bde45",
+      "actual": "dfea99123aef703548dbc2326229b0d3ed933010c592f6477a7518c1795bde45",
+      "match": true
+    },
+    {
+      "suite": "defectors_py",
+      "unit_id": "DefectorsPy/sentry",
+      "expected": "4957be386bc3000c4eebe90279c7fd782f4b4fcb462c582465d8df1552bb6e52",
+      "actual": "4957be386bc3000c4eebe90279c7fd782f4b4fcb462c582465d8df1552bb6e52",
+      "match": true
+    },
+    {
+      "suite": "defectors_py",
+      "unit_id": "DefectorsPy/ansible",
+      "expected": "c6487a279a543a146ab9cbf8bfd9255606142d659e0f86df984c85d0a9cb86e5",
+      "actual": "c6487a279a543a146ab9cbf8bfd9255606142d659e0f86df984c85d0a9cb86e5",
+      "match": true
+    },
+    {
+      "suite": "github15",
+      "unit_id": "GitHub15/android-uil",
+      "expected": "a9f940706f54550f289de75c7da795e06468d358dfa7b1e6082bda38e8cb3241",
+      "actual": "a9f940706f54550f289de75c7da795e06468d358dfa7b1e6082bda38e8cb3241",
+      "match": true
+    },
+    {
+      "suite": "github15",
+      "unit_id": "GitHub15/mapdb",
+      "expected": "ca195470cce7ba364c9b3ebce4f9fa3dbab29fa200cf3744ad7775e348ed3806",
+      "actual": "ca195470cce7ba364c9b3ebce4f9fa3dbab29fa200cf3744ad7775e348ed3806",
+      "match": true
+    },
+    {
+      "suite": "github15",
+      "unit_id": "GitHub15/oryx",
+      "expected": "0e2f935c3c064937b603c31e07da4fa2e66db4b64cfeab94da30ce07500350d6",
+      "actual": "0e2f935c3c064937b603c31e07da4fa2e66db4b64cfeab94da30ce07500350d6",
+      "match": true
+    },
+    {
+      "suite": "github15",
+      "unit_id": "GitHub15/junit",
+      "expected": "b718e41e21c4d7817d40520a3d3b89d7131afdb8684cee23dddf00a01d184760",
+      "actual": "b718e41e21c4d7817d40520a3d3b89d7131afdb8684cee23dddf00a01d184760",
+      "match": true
+    },
+    {
+      "suite": "github15",
+      "unit_id": "GitHub15/ceylon-ide",
+      "expected": "4d1809954d397801338983d50f4f638e8d2ad91304692a3fe2fbaa0271e3255f",
+      "actual": "4d1809954d397801338983d50f4f638e8d2ad91304692a3fe2fbaa0271e3255f",
+      "match": true
+    },
+    {
+      "suite": "github15",
+      "unit_id": "GitHub15/titan",
+      "expected": "0d8ac62cd92b4581fdbd76499cc0baf05bca539b00df6f7b0c078fd8f174ccd4",
+      "actual": "0d8ac62cd92b4581fdbd76499cc0baf05bca539b00df6f7b0c078fd8f174ccd4",
+      "match": true
+    },
+    {
+      "suite": "github15",
+      "unit_id": "GitHub15/broadleaf",
+      "expected": "a9f196726b9c40f222710c2d1007e12658fa87ca8769bc57c07f47731b58fed5",
+      "actual": "a9f196726b9c40f222710c2d1007e12658fa87ca8769bc57c07f47731b58fed5",
+      "match": true
+    },
+    {
+      "suite": "github15",
+      "unit_id": "GitHub15/orientdb",
+      "expected": "101f7ba65aa6d078cdc25a8bda84c67d9749685f59512ce3b3dd44447020e60f",
+      "actual": "101f7ba65aa6d078cdc25a8bda84c67d9749685f59512ce3b3dd44447020e60f",
+      "match": true
+    },
+    {
+      "suite": "github15",
+      "unit_id": "GitHub15/elasticsearch",
+      "expected": "35cb9b31fa0c7ceefa8e57e14cd91766d94572f39d45eb47ec7b3c718e4a0c6a",
+      "actual": "35cb9b31fa0c7ceefa8e57e14cd91766d94572f39d45eb47ec7b3c718e4a0c6a",
+      "match": true
+    },
+    {
+      "suite": "apachejit",
+      "unit_id": "ApacheJIT/cassandra",
+      "expected": "928961825b4a2b316750bae6f005c92ffd08cd7de864659e7c4e3fb37eca7073",
+      "actual": "928961825b4a2b316750bae6f005c92ffd08cd7de864659e7c4e3fb37eca7073",
+      "match": true
+    },
+    {
+      "suite": "apachejit",
+      "unit_id": "ApacheJIT/flink",
+      "expected": "19fd85d628b75103c43a8edb2d458ecf597e6e9ba437e0afc79ae11d3a500992",
+      "actual": "19fd85d628b75103c43a8edb2d458ecf597e6e9ba437e0afc79ae11d3a500992",
+      "match": true
+    },
+    {
+      "suite": "apachejit",
+      "unit_id": "ApacheJIT/hadoop",
+      "expected": "75e461e5686ded322be82d43906579dc6a4234405fef837f5ebe2155e1d791e8",
+      "actual": "75e461e5686ded322be82d43906579dc6a4234405fef837f5ebe2155e1d791e8",
+      "match": true
+    },
+    {
+      "suite": "apachejit",
+      "unit_id": "ApacheJIT/ignite",
+      "expected": "eba4af2250429d83b349e0325f83e2c2e76416b310e714ba7e7e8bb1ea5aca8e",
+      "actual": "eba4af2250429d83b349e0325f83e2c2e76416b310e714ba7e7e8bb1ea5aca8e",
+      "match": true
+    },
+    {
+      "suite": "apachejit",
+      "unit_id": "ApacheJIT/kafka",
+      "expected": "22cd88c46c4bb13bedf0dc874cc6a769822407b1da3a4c1c3064370f3473f152",
+      "actual": "22cd88c46c4bb13bedf0dc874cc6a769822407b1da3a4c1c3064370f3473f152",
+      "match": true
+    },
+    {
+      "suite": "apachejit",
+      "unit_id": "ApacheJIT/spark",
+      "expected": "afed4ff6255898897e5f9104fc526014d12664187dc497786c17b67bd111a68e",
+      "actual": "afed4ff6255898897e5f9104fc526014d12664187dc497786c17b67bd111a68e",
+      "match": true
+    },
+    {
+      "suite": "apachejit",
+      "unit_id": "ApacheJIT/zookeeper",
+      "expected": "3999647f27937aa1e93df0de7d784955ceada8d035bca0f5fa70a7952832ad71",
+      "actual": "3999647f27937aa1e93df0de7d784955ceada8d035bca0f5fa70a7952832ad71",
+      "match": true
+    }
+  ]
+}

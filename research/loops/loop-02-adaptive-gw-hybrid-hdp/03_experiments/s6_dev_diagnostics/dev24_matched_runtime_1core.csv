@@ -1,0 +1,3 @@
+target,n,d,n_sources,ca_ugw_precached_s,ca_ugw_cold_start_s,emkca_1seed_s,emkca_5seed_s,ksete_1seed_s,ksete_5seed_s,speedup_vs_emkca_1seed_cold,speedup_vs_ksete_1seed_cold,speedup_vs_ksete_5seed_precached
+DefectorsPy/core,5100,30,47,0.416,4.14,8.622,43.016,66.767,334.129,2.1,16.1,803.5
+GitHub15/neo4j,6705,60,47,0.635,4.357,12.293,61.397,94.165,469.879,2.8,21.6,740.3
